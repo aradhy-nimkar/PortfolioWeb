@@ -1,5 +1,5 @@
 /* =============================================
-   ARADHY NIMKAR — PORTFOLIO STYLESHEET
+   ARADHY NIMKAR â€” PORTFOLIO STYLESHEET
    ============================================= */
 
 /* ---- CSS VARIABLES ---- */
@@ -397,7 +397,7 @@ body {
   background: var(--border);
 }
 
-/* Hero Right — Avatar */
+/* Hero Right â€” Avatar */
 .hero-right {
   display: flex;
   justify-content: center;
@@ -456,7 +456,6 @@ body {
   transform: translate(-50%, -50%);
   border-radius: 50%;
   object-fit: cover;
-  object-position: center 20%;
   border: 3px solid rgba(59,130,246,0.4);
   box-shadow: 0 0 0 6px rgba(59,130,246,0.08), 0 20px 60px rgba(0,0,0,0.5);
   z-index: 2;
@@ -986,7 +985,7 @@ body {
   line-height: 1.7;
 }
 .tl-points li::before {
-  content: '▸';
+  content: 'â–¸';
   position: absolute;
   left: 0;
   color: var(--accent-blue);
@@ -1222,3 +1221,4 @@ body {
     font-weight: 600;
     text-align: center;
 }
+

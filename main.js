@@ -1,5 +1,5 @@
 /* =============================================
-   ARADHY NIMKAR — PORTFOLIO JAVASCRIPT
+   ARADHY NIMKAR â€” PORTFOLIO JAVASCRIPT
    ============================================= */
 
 // ===== CURSOR GLOW =====
@@ -156,7 +156,7 @@ function animateParticles() {
 }
 animateParticles();
 
-// ===== INTERSECTION OBSERVER — SKILL BARS & TIMELINE =====
+// ===== INTERSECTION OBSERVER â€” SKILL BARS & TIMELINE =====
 const observerOptions = { threshold: 0.15 };
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
@@ -270,7 +270,7 @@ form.addEventListener("submit", async function (e) {
             form.reset();
             successMsg.style.display = "block";
 
-            submitBtn.querySelector(".btn-text").textContent = "Sent ✓";
+            submitBtn.querySelector(".btn-text").textContent = "Sent";
 
             setTimeout(() => {
                 successMsg.style.display = "none";
@@ -288,3 +288,4 @@ form.addEventListener("submit", async function (e) {
         submitBtn.disabled = false;
     }
 });
+
