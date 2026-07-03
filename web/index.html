@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aradhy Nimkar | Java Developer & Backend Engineer</title>
+  <meta name="description" content="Portfolio of Aradhy Nimkar – Java Developer specializing in Spring Boot Microservices, Kafka, Redis, AWS, and Cloud-native systems at NCDEX e Markets Ltd." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR GLOW ===== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===== PARTICLES CANVAS ===== -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">AN</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-container">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for opportunities
+        </div>
+        <h1 class="hero-title">
+          <span class="greeting">Hello, I'm</span>
+          <span class="name-line">
+            <span class="name-first">Aradhy</span>
+            <span class="name-last">Nimkar</span>
+          </span>
+        </h1>
+        <div class="hero-roles">
+          <span class="role-prefix">I build</span>
+          <div class="role-typewriter" id="roleTypewriter"></div>
+        </div>
+        <p class="hero-desc">
+          Backend Engineer at <a href="https://market.neml.in" target="_blank" class="company-link">NCDEX e Markets Ltd</a> powering India's auction &amp; trading platform. I architect scalable, cloud-native microservices that handle millions of transactions.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-secondary">Get In Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">1+</span>
+            <span class="stat-label">Years Exp</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Microservices</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">∞</span>
+            <span class="stat-label">Commits</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="avatar-wrapper">
+          <div class="avatar-ring ring-1"></div>
+          <div class="avatar-ring ring-2"></div>
+          <div class="avatar-ring ring-3"></div>
+          <div class="avatar-glow"></div>
+          <img src="avatar.png" alt="Aradhy Nimkar" class="avatar-img" />
+          <div class="tech-orbs">
+            <div class="orb orb-1" title="Spring Boot"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" /></div>
+            <div class="orb orb-2" title="Java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" /></div>
+            <div class="orb orb-3" title="Docker"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" /></div>
+            <div class="orb orb-4" title="AWS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" /></div>
+            <div class="orb orb-5" title="Kafka"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" alt="Kafka" /></div>
+            <div class="orb orb-6" title="Redis"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll down</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about section-pad" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">WHO AM I</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            I'm a passionate <strong>Java Developer</strong> specializing in building robust, high-performance backend systems for financial markets.
+          </p>
+          <p>
+            Currently working at <strong>NCDEX e Markets LTD(NeML)</strong>, I contribute to <a href="https://market.neml.in" target="_blank" class="inline-link">market.neml.in</a> — India's leading electronic commodity auction and trading platform, connecting farmers, traders, and buyers across the country.
+          </p>
+          <p>
+            My expertise lies in designing event-driven microservices architectures using Spring Boot, Kafka, and Redis — systems engineered for throughput, resilience, and zero-downtime deployments on AWS.
+          </p>
+          <div class="about-details">
+            <div class="detail-row">
+              <span class="detail-icon">📍</span>
+              <span>India</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-icon">🏢</span>
+              <span>NCDEX e Markets Ltd (NeML)</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-icon">💼</span>
+              <span>Java Developer — Auction &amp; Trading Platform</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-icon">🌐</span>
+              <a href="https://market.neml.in" target="_blank" class="inline-link">market.neml.in</a>
+            </div>
+          </div>
+        </div>
+        <div class="about-card-stack">
+          <div class="info-card card-glow">
+            <div class="info-card-icon">🚀</div>
+            <h3>Backend Architect</h3>
+            <p>Designing scalable microservices that handle real-time commodity trading and auctions at national scale.</p>
+          </div>
+          <div class="info-card card-glow">
+            <div class="info-card-icon">⚡</div>
+            <h3>Event-Driven Systems</h3>
+            <p>Building Kafka-powered pipelines for low-latency data processing across distributed services.</p>
+          </div>
+          <div class="info-card card-glow">
+            <div class="info-card-icon">☁️</div>
+            <h3>Cloud-Native</h3>
+            <p>Deploying and managing containerized workloads on AWS with Docker and modern DevOps practices.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="skills section-pad" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">WHAT I USE</span>
+        <h2 class="section-title">Tech <span class="gradient-text">Stack</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title"><span class="cat-dot"></span>Core Languages</h3>
+          <div class="skill-chips">
+            <div class="skill-chip featured" id="skill-java">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
+              <span>Java</span>
+              <div class="chip-level">Expert</div>
+            </div>
+            <div class="skill-chip" id="skill-sql">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="SQL" />
+              <span>SQL</span>
+              <div class="chip-level">Advanced</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title"><span class="cat-dot" style="background:#34d399"></span>Frameworks</h3>
+          <div class="skill-chips">
+            <div class="skill-chip featured" id="skill-springboot">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" />
+              <span>Spring Boot</span>
+              <div class="chip-level">Expert</div>
+            </div>
+            <div class="skill-chip" id="skill-microservices">
+              <span class="text-icon">⚙️</span>
+              <span>Microservices</span>
+              <div class="chip-level">Advanced</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title"><span class="cat-dot" style="background:#fb923c"></span>Messaging &amp; Cache</h3>
+          <div class="skill-chips">
+            <div class="skill-chip featured" id="skill-kafka">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" alt="Kafka" />
+              <span>Apache Kafka</span>
+              <div class="chip-level">Advanced</div>
+            </div>
+            <div class="skill-chip" id="skill-redis">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" />
+              <span>Redis</span>
+              <div class="chip-level">Advanced</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title"><span class="cat-dot" style="background:#60a5fa"></span>Cloud &amp; DevOps</h3>
+          <div class="skill-chips">
+            <div class="skill-chip featured" id="skill-aws">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" />
+              <span>AWS</span>
+              <div class="chip-level">Intermediate</div>
+            </div>
+            <div class="skill-chip" id="skill-docker">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" />
+              <span>Docker</span>
+              <div class="chip-level">Advanced</div>
+            </div>
+            <div class="skill-chip" id="skill-git">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" />
+              <span>Git</span>
+              <div class="chip-level">Advanced</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Skill bars -->
+      <div class="skill-bars-section">
+        <h3 class="skill-bars-title">Proficiency Levels</h3>
+        <div class="skill-bars">
+          <div class="skill-bar-item" data-level="95">
+            <div class="bar-label"><span>Java</span><span class="bar-pct">95%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:95%"></div></div>
+          </div>
+          <div class="skill-bar-item" data-level="90">
+            <div class="bar-label"><span>Spring Boot</span><span class="bar-pct">90%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:90%"></div></div>
+          </div>
+          <div class="skill-bar-item" data-level="85">
+            <div class="bar-label"><span>Microservices</span><span class="bar-pct">85%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:85%"></div></div>
+          </div>
+          <div class="skill-bar-item" data-level="82">
+            <div class="bar-label"><span>Apache Kafka</span><span class="bar-pct">82%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:82%"></div></div>
+          </div>
+          <div class="skill-bar-item" data-level="80">
+            <div class="bar-label"><span>Redis</span><span class="bar-pct">80%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:80%"></div></div>
+          </div>
+          <div class="skill-bar-item" data-level="78">
+            <div class="bar-label"><span>AWS</span><span class="bar-pct">78%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:78%"></div></div>
+          </div>
+          <div class="skill-bar-item" data-level="88">
+            <div class="bar-label"><span>Docker</span><span class="bar-pct">88%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:88%"></div></div>
+          </div>
+          <div class="skill-bar-item" data-level="90">
+            <div class="bar-label"><span>Git</span><span class="bar-pct">90%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:90%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="projects section-pad" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">WHAT I BUILT</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured-project" id="proj-neml">
+          <div class="proj-badge">Featured</div>
+          <div class="proj-header">
+            <div class="proj-icon">🏛️</div>
+            <div class="proj-meta">
+              <h3>NeML Auction &amp; Trading Platform</h3>
+              <span class="proj-company">NCDEX e Markets Ltd</span>
+            </div>
+          </div>
+          <p class="proj-desc">
+            End-to-end electronic auction and commodity trading platform powering India's agricultural markets. Handles thousands of concurrent bids, real-time price discovery, and multi-warehouse logistics integration.
+          </p>
+          <div class="proj-arch">
+            <span class="arch-label">Architecture:</span>
+            <span class="arch-tag">Event-Driven</span>
+            <span class="arch-tag">CQRS</span>
+            <span class="arch-tag">API Gateway</span>
+          </div>
+          <div class="proj-tech">
+            <span class="tech-tag">Java 17</span>
+            <span class="tech-tag">Spring Boot</span>
+            <span class="tech-tag">Kafka</span>
+            <span class="tech-tag">Redis</span>
+            <span class="tech-tag">AWS</span>
+            <span class="tech-tag">Docker</span>
+            <span class="tech-tag">PostgreSQL</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://market.neml.in" target="_blank" class="proj-link primary">
+              <span>🌐</span> Live Platform
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-payment">
+          <div class="proj-header">
+            <div class="proj-icon">💳</div>
+            <div class="proj-meta">
+              <h3>Payment Gateway Microservice</h3>
+              <span class="proj-company">Personal Project</span>
+            </div>
+          </div>
+          <p class="proj-desc">
+            Reactive payment gateway built with Spring WebFlux, featuring JWT auth, merchant API key management, Kafka event sourcing, and distributed transaction management across services.
+          </p>
+          <div class="proj-tech">
+            <span class="tech-tag">Spring WebFlux</span>
+            <span class="tech-tag">Kafka</span>
+            <span class="tech-tag">JWT</span>
+            <span class="tech-tag">Redis</span>
+            <span class="tech-tag">Flyway</span>
+            <span class="tech-tag">Docker</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="proj-link secondary">
+              <span>📂</span> View Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-auth">
+          <div class="proj-header">
+            <div class="proj-icon">🔐</div>
+            <div class="proj-meta">
+              <h3>Auth Service with API Key Management</h3>
+              <span class="proj-company">Personal Project</span>
+            </div>
+          </div>
+          <p class="proj-desc">
+            Enterprise-grade authentication microservice with multi-tenant merchant support, API key rotation, rate limiting via Redis, and OAuth2-compatible JWT issuance.
+          </p>
+          <div class="proj-tech">
+            <span class="tech-tag">Spring Security</span>
+            <span class="tech-tag">JWT</span>
+            <span class="tech-tag">Redis</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">Flyway Migrations</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="proj-link secondary">
+              <span>📂</span> View Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-eventdriven">
+          <div class="proj-header">
+            <div class="proj-icon">⚡</div>
+            <div class="proj-meta">
+              <h3>Event-Driven Order Processing</h3>
+              <span class="proj-company">Personal Project</span>
+            </div>
+          </div>
+          <p class="proj-desc">
+            High-throughput order management system leveraging Kafka topics for decoupled service communication, with idempotency guarantees, dead-letter queues, and real-time status streaming via SSE.
+          </p>
+          <div class="proj-tech">
+            <span class="tech-tag">Kafka</span>
+            <span class="tech-tag">Spring Boot</span>
+            <span class="tech-tag">WebFlux</span>
+            <span class="tech-tag">SSE</span>
+            <span class="tech-tag">DLQ Pattern</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="proj-link secondary">
+              <span>📂</span> View Code
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section class="experience section-pad" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">MY JOURNEY</span>
+        <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item active" id="exp-neml">
+          <div class="timeline-dot pulse"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Java Developer</h3>
+                <span class="tl-company">NCDEX e Markets Limited (NeML)</span>
+              </div>
+              <div class="tl-period">
+                <span class="tl-badge current">Current</span>
+                <span class="tl-dates">2025 – Present</span>
+              </div>
+            </div>
+            <ul class="tl-points">
+              <li>Developing and maintaining backend services for India's national commodity auction platform <a href="https://market.neml.in" target="_blank" class="inline-link">market.neml.in</a></li>
+              <li>Building event-driven microservices using Apache Kafka for real-time bid processing and price discovery</li>
+              <li>Implementing Redis caching strategies to reduce database load by 60%+ during peak auction hours</li>
+              <li>Containerizing services with Docker and managing deployments on AWS infrastructure</li>
+              <li>Collaborating with cross-functional teams using Git-based trunk-based development workflows</li>
+            </ul>
+            <div class="tl-tech">
+              <span>Java</span><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>AWS</span><span>Docker</span><span>Git</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact section-pad" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">LET'S TALK</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-sub">Have a project in mind or just want to connect? Drop me a message.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card" id="contact-email">
+            <div class="contact-card-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:nimkararadhy@gmail.com" class="inline-link">nimkararadhy@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-linkedin">
+            <div class="contact-card-icon">💼</div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="http://linkedin.com/in/aradhy-nimkar"  class="inline-link">linkedin.com/in/aradhy-nimkar</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-github">
+            <div class="contact-card-icon">🐙</div>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/aradhynimkar" target="_blank" class="inline-link">github.com/aradhynimkar</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-platform">
+            <div class="contact-card-icon">🌐</div>
+            <div>
+              <h4>Work Platform</h4>
+              <a href="https://market.neml.in" target="_blank" class="inline-link">market.neml.in</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="formName">Your Name</label>
+            <input type="text" id="formName" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="formEmail">Email Address</label>
+            <input type="email" id="formEmail" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="formSubject">Subject</label>
+            <input type="text" id="formSubject" placeholder="Project Collaboration" required />
+          </div>
+          <div class="form-group">
+            <label for="formMessage">Message</label>
+            <textarea id="formMessage" rows="5" placeholder="Tell me about your project or just say hi..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit" id="formSubmitBtn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-icon">→</span>
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✅ Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">Aradhy Nimkar</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-tagline">Building the future of financial markets, one microservice at a time.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Aradhy Nimkar. </p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
